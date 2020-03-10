@@ -1,7 +1,9 @@
 # Comandos básicos de Github
 
 • Git config: Establece una configuración específica de usuario.
+
 • git init: Este comando se usa para crear un nuevo repertorio GIT.
+
 • git add: Este comando puede ser usado para agregar archivos al index.
 • git clone: Este comando se usa con el propósito de revisar repertorios. 
 • git commit: El comando commit es usado para cambiar a la cabecera. Ten en cuenta que cualquier cambio 
